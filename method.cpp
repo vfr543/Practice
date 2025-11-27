@@ -1,18 +1,22 @@
 #include<iostream>
+#include<vector>
 using namespace std;
 int main() {
 	setlocale(LC_ALL, "Russian");
-	int a[10];
-	cout << "Введите 10 чисел" << endl;
-	for (int i = 0; i < 10; i++) {
+	cout << "Введите кол-во чисел" << endl;
+	int n;
+	cin >> n;
+	vector<int> a(n);
+	cout << "Введите числа" << endl;
+	for (int i = 0; i < n; i++) {
 		cin >> a[i];
 	}
 	int max = a[0];
-	for (int i = 0; i < 10; i++) {
+	for (int i = 0; i < n; i++) {
 		if (max < a[i]) {
 			max = a[i];
 		}
 	}
-	cout << "Максимальное из 10 чисел: " << max << endl;
+	cout << "Максимальное число: " << max << endl;
 	return 0;
 }
